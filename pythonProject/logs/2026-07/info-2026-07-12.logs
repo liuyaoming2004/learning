@@ -1,0 +1,5 @@
+2026-07-12 23:28:44,272 main.py[136] [DEBUG] debug [tid:192156 funName:<module>]
+2026-07-12 23:28:44,273 main.py[137] [INFO] info [tid:192156 funName:<module>]
+2026-07-12 23:28:44,273 main.py[138] [WARNING] warn [tid:192156 funName:<module>]
+2026-07-12 23:28:44,273 main.py[139] [ERROR] error [tid:192156 funName:<module>]
+2026-07-12 23:28:44,274 main.py[140] [CRITICAL] critical [tid:192156 funName:<module>]
